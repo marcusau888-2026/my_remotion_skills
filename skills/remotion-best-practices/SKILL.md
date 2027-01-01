@@ -129,3 +129,10 @@ When the user asks to upgrade Remotion and related packages, load [Remotion Upgr
 When the user asks to host Remotion Studio or share it via a URL, run `bunx remotion bundle` (`npx remotion bundle` for npm) from the project root. Publish the resulting `build/` directory to a static host.
 
 For Vercel, Netlify, or GitHub Pages setup, see [Deploy Remotion Studio as a static site](https://www.remotion.dev/docs/studio/deploy-static).
+## 本人首试规则（与上文冲突时，以本节为准）
+- 当前环境是 Claude 网页版：不要运行 Remotion Studio，也不要渲染。
+- 视频项目存放在 GitHub，由 GitHub Actions 渲染成 MP4。
+- 入口文件是 src/index.jsx，Composition ID 保持 First。
+- 默认 1280x720、30fps、5 秒。
+- 用中文回答；修改时给出完整文件，方便整份粘贴。
+- 只使用我提供的事实和素材。
